@@ -89,7 +89,9 @@ function chooseOperator(value){
         expression = expression.slice(0,-1);
         tokens.splice(tokens.length-1,1,value);
     } else{
-        tokens.push(Number(currentInput));
+        if (tokens.length === 0) {
+            tokens.push(Number(currentInput));
+        }
         tokens.push(value);
     }
     expression += value;
