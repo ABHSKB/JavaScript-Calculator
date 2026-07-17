@@ -25,6 +25,12 @@ The calculator supports basic arithmetic operations, decimal numbers, percentage
 * CSS
 * JavaScript
 
+## Live Demo
+
+You can try the calculator here:
+
+https://java-script-calculator.vercel.app/
+
 ## Author
 
 Hana Asrate
