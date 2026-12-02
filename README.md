@@ -1,36 +1,55 @@
-# Calculator
+# JavaScript Calculator
 
-This is a simple calculator built using HTML, CSS, and JavaScript.
-
-The calculator supports basic arithmetic operations, decimal numbers, percentages, and operator precedence without using JavaScript's `eval()` function.
+A simple calculator built with HTML, CSS, and JavaScript that performs basic arithmetic operations through an interactive user interface.
 
 ## Features
 
-* Addition
-* Subtraction
-* Multiplication
-* Division
-* Percentage
-* Decimal numbers
-* Backspace button
-* Clear button
-* Operator replacement
-* Operator precedence
-* Continue calculating after pressing =
-* Handles division by zero
+- **Basic Arithmetic Operations:** Supports addition, subtraction, multiplication, and division.
+- **Two-Operand Calculation:** Performs one arithmetic operation at a time using exactly two operands.
+- **Interactive Interface:** Allows users to enter numbers and select arithmetic operators.
+- **Clear Function:** Clears the current calculation and allows users to start again.
 
-## Technologies
+## Technologies Used
 
-* HTML
-* CSS
-* JavaScript
+- HTML5
+- CSS3
+- JavaScript
 
-## Live Demo
+## How to Use
 
-You can try the calculator here:
+1. Open the [Live Demo](https://java-script-calculator.vercel.app/).
+2. Enter the first number.
+3. Select an arithmetic operator (+, -, ×, ÷).
+4. Enter the second number.
+5. Press the equals (=) button to display the result.
+6. Use the clear button to reset the calculator.
 
-https://java-script-calculator.vercel.app/
+## Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ABHSKB/JavaScript-Calculator.git
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your web browser.
+
+## Project Structure
+
+```text
+JavaScript-Calculator/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
 ## Author
 
-Hana Asrate
+**Hana Asrate**
+
+Software Engineering Student
+
+[GitHub Profile](https://github.com/ABHSKB)
